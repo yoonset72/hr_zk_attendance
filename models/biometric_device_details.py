@@ -762,9 +762,6 @@ class BiometricDeviceDetails(models.Model):
             'context': {'search_default_group_by_employee_id': 1}
     }
 
-
-
-
     def action_restart_device(self):
         zk = self._get_connection_object()
         conn = self.device_connect(zk)
